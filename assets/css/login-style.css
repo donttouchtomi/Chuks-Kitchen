@@ -231,3 +231,6 @@ body {
 	}
   }
 }
+
+.demo-note { margin: 16px 0; line-height: 1.5; color: #1f2937; }
+a.loginBtn { display: block; box-sizing: border-box; text-align: center; text-decoration: none; line-height: 45px; background: #ff7a18; color: #fff; }
